@@ -11,4 +11,4 @@ I create this repo to showing you FTC Sample code and helps you to understand Ja
 |------|:-------------:|:--------: | :----:  |:-----------:|
 |  1    |    SkyStone  | [Samples Code](https://github.com/FIRST-Tech-Challenge/SkyStone/tree/master/FtcRobotController/src/main/java/org/firstinspires/ftc/robotcontroller/external/samples)|  [Repo](https://github.com/FIRST-Tech-Challenge/SkyStone/)| [FIRST-Tech-Challenge](https://github.com/FIRST-Tech-Challenge)|
 |  2   | FtcRobotController| [Samples Code](https://github.com/FIRST-Tech-Challenge/FtcRobotController/tree/master/FtcRobotController/src/main/java/org/firstinspires/ftc/robotcontroller/external/samples)| [Repo](https://github.com/FIRST-Tech-Challenge/FtcRobotController)| [FIRST-Tech-Challenge](https://github.com/FIRST-Tech-Challenge)|
-|  3   | Java Documentation from FTC| [Samples Code](https://ftctechnh.github.io/ftc_app/doc/javadoc/index.html)| - |
+|  3   | Java Documentation from FTC (Recomended)| [Samples Code](https://ftctechnh.github.io/ftc_app/doc/javadoc/index.html)| - | - |
