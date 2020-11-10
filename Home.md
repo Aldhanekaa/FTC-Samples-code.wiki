@@ -1,5 +1,5 @@
 # Welcome to the FTC-Samples-code wiki!
----
+
 ## First of all what is FTC (FIRST-Tech-Challenge)?
 
 The FIRST Tech Challenge seeks to inspire youth to become the next generation of STEM leaders and innovators through participation in mentor-guided robotics competition. Teams who participate in the FIRST Tech Challenge must build a robot that performs a variety of tasks. The tasks vary from season to season, and are based on a set of game rules that are published at the start of each season. The more tasks that a robot can complete, the more points a team will earn. More information for FIRST-Tech-Challenge [click here](https://github.com/FIRST-Tech-Challenge/SkyStone/wiki/The-FTC-Control-System).
