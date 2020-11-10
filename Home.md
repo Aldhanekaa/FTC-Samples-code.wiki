@@ -7,6 +7,10 @@ The FIRST Tech Challenge seeks to inspire youth to become the next generation of
 ## What is the purpose of this Repo?
 I create this repo to showing you FTC Sample code and helps you to understand Java programming language for Robot and improve your code more readable with see the samples code.
 
+---
+Feel free to contribute!
+
+
 | No.  |          Title|  Link     |  Link    | Repository owner  |
 |------|:-------------:|:--------: | :----:  |:-----------:|
 |  1    |    SkyStone  | [Samples Code](https://github.com/FIRST-Tech-Challenge/SkyStone/tree/master/FtcRobotController/src/main/java/org/firstinspires/ftc/robotcontroller/external/samples)|  [Repo](https://github.com/FIRST-Tech-Challenge/SkyStone/)| [FIRST-Tech-Challenge](https://github.com/FIRST-Tech-Challenge)|
